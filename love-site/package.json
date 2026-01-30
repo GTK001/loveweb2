@@ -1,0 +1,9 @@
+{
+    "name": "love-website",
+    "version": "1.0.0",
+    "description": "A romantic love website",
+    "scripts": {
+        "dev": "python -m http.server 3000",
+        "start": "python -m http.server 8080"
+    }
+}
